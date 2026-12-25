@@ -23,8 +23,7 @@ After completing this lab, you will be able to:
 - Customize team process
 
 ## EShopWeb Solution GitHub Project
-[https://github.com/MicrosoftLearning/eShopOnWeb](https://github.com/MicrosoftLearning/eShopOnWeb)
-
+Node Vercel Shopping AI Assistant App : https://github.com/olfa-arfani/Redish
 
 ## 2. Connect to Azure Portal
 
